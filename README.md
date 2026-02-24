@@ -1,10 +1,3 @@
-# BeatHub API
+# beathub-api
 
-Welcome to the backend of BeatHub.
-
-- Status: Initial Setup
-- Developer: Siddarth
-
-Showing diff between files
-
-Reverting back
+git checkout develop
